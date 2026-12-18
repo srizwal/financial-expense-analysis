@@ -1,0 +1,26 @@
+finding,value
+Total income (NPR),1223365
+Total expenses (NPR),869890
+Total savings (NPR),353475
+Overall savings rate (%),28.9
+Average monthly expenses (NPR),72491
+Highest spending month,April
+Highest monthly expenses (NPR),90151
+Lowest spending month,March
+Lowest monthly expenses (NPR),51278
+Best savings rate month,September
+Best monthly savings rate (%),56.8
+Lowest savings rate month,April
+Lowest monthly savings rate (%),4.9
+Months with savings rate below 10%,2
+Biggest expense category,Rent
+Biggest category spending (NPR),264000
+Biggest category share of expenses (%),30.3
+Top 3 categories share of expenses (%),54.1
+Most used payment method (by amount),Bank Transfer
+Most used payment method share (%),24.4
+Cash share of expenses (%),15.3
+Duplicate rows removed,14
+Rows dropped (missing amount),5
+Rows in cleaned dataset,431
+Data note,"Synthetic dataset, not real transactions"

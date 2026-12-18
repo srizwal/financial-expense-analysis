@@ -1,0 +1,432 @@
+transaction_id,transaction_date,month_number,month_name,description,category,transaction_type,amount_npr,payment_method
+TXN0001,2025-01-01,1,January,Room rent,Rent,Expense,22000,Bank Transfer
+TXN0002,2025-01-02,1,January,Dinner with friends,Dining Out,Expense,1510,Debit Card
+TXN0003,2025-01-02,1,January,Micro bus fare,Transport,Expense,69,Cash
+TXN0004,2025-01-03,1,January,Milk and eggs,Groceries,Expense,330,Cash
+TXN0005,2025-01-03,1,January,No description,Uncategorized,Expense,790,Mobile Banking
+TXN0006,2025-01-07,1,January,Sent money to family,Family Support,Expense,8000,eSewa
+TXN0007,2025-01-08,1,January,Pathao ride,Transport,Expense,525,Khalti
+TXN0008,2025-01-08,1,January,Water bill,Utilities,Expense,465,Cash
+TXN0009,2025-01-08,1,January,Mobile data and recharge,Mobile & Data,Expense,565,eSewa
+TXN0010,2025-01-09,1,January,Big Mart groceries,Groceries,Expense,3050,Khalti
+TXN0011,2025-01-09,1,January,Internet bill,Utilities,Expense,1500,Mobile Banking
+TXN0012,2025-01-09,1,January,Micro bus fare,Transport,Expense,70,Cash
+TXN0013,2025-01-10,1,January,Pathao ride,Transport,Expense,245,Cash
+TXN0014,2025-01-11,1,January,Micro bus fare,Transport,Expense,36,eSewa
+TXN0015,2025-01-12,1,January,Office lunch order,Dining Out,Expense,465,Cash
+TXN0016,2025-01-13,1,January,Milk and eggs,Groceries,Expense,475,eSewa
+TXN0017,2025-01-14,1,January,Pathao ride,Transport,Expense,525,Cash
+TXN0018,2025-01-14,1,January,Clothes shopping,Shopping,Expense,3475,Debit Card
+TXN0019,2025-01-14,1,January,Electricity bill (NEA),Utilities,Expense,1675,Mobile Banking
+TXN0020,2025-01-18,1,January,Micro bus fare,Transport,Expense,54,eSewa
+TXN0021,2025-01-18,1,January,Life insurance premium,Insurance,Expense,6500,Bank Transfer
+TXN0022,2025-01-20,1,January,Hospital check-up and treatment,Health,Expense,18000,Debit Card
+TXN0023,2025-01-21,1,January,Micro bus fare,Transport,Expense,37,eSewa
+TXN0024,2025-01-24,1,January,Office lunch order,Dining Out,Expense,640,eSewa
+TXN0025,2025-01-24,1,January,Milk and eggs,Groceries,Expense,520,eSewa
+TXN0026,2025-01-25,1,January,Pathao ride,Transport,Expense,455,Cash
+TXN0027,2025-01-25,1,January,Pathao ride,Transport,Expense,155,eSewa
+TXN0028,2025-01-25,1,January,Micro bus fare,Transport,Expense,62,Cash
+TXN0029,2025-01-25,1,January,Futsal with friends,Entertainment,Expense,665,Khalti
+TXN0030,2025-01-26,1,January,Online order (Daraz),Shopping,Expense,1975,Credit Card
+TXN0031,2025-01-26,1,January,Futsal with friends,Entertainment,Expense,465,eSewa
+TXN0032,2025-01-28,1,January,Monthly salary,Salary,Income,85000,Bank Transfer
+TXN0033,2025-02-01,2,February,Big Mart groceries,Groceries,Expense,3125,Debit Card
+TXN0034,2025-02-01,2,February,Petrol for scooter,Transport,Expense,1380,Cash
+TXN0035,2025-02-02,2,February,Cafe coffee and snacks,Dining Out,Expense,595,eSewa
+TXN0036,2025-02-04,2,February,Pathao ride,Transport,Expense,445,Khalti
+TXN0037,2025-02-04,2,February,Micro bus fare,Transport,Expense,46,Khalti
+TXN0038,2025-02-04,2,February,Pathao ride,Transport,Expense,165,Cash
+TXN0039,2025-02-04,2,February,Vegetable market (Kalimati),Groceries,Expense,1685,Cash
+TXN0040,2025-02-04,2,February,Room rent,Rent,Expense,22000,Bank Transfer
+TXN0041,2025-02-05,2,February,Cafe coffee and snacks,Dining Out,Expense,360,eSewa
+TXN0042,2025-02-05,2,February,Cafe coffee and snacks,Dining Out,Expense,855,eSewa
+TXN0043,2025-02-06,2,February,Sent money to family,Family Support,Expense,8000,eSewa
+TXN0044,2025-02-06,2,February,Freelance project payment,Freelance,Income,20280,Bank Transfer
+TXN0045,2025-02-07,2,February,Mobile data and recharge,Mobile & Data,Expense,680,eSewa
+TXN0046,2025-02-08,2,February,Neighbourhood grocery store,Groceries,Expense,1465,Debit Card
+TXN0047,2025-02-09,2,February,Electricity bill (NEA),Utilities,Expense,1035,Mobile Banking
+TXN0048,2025-02-09,2,February,Micro bus fare,Transport,Expense,75,eSewa
+TXN0049,2025-02-10,2,February,Dinner with friends,Dining Out,Expense,2380,Cash
+TXN0050,2025-02-11,2,February,Water bill,Utilities,Expense,395,Cash
+TXN0051,2025-02-11,2,February,Internet bill,Utilities,Expense,1500,eSewa
+TXN0052,2025-02-12,2,February,Online data analytics course fee,Education,Expense,12000,Credit Card
+TXN0053,2025-02-13,2,February,Cafe coffee and snacks,Dining Out,Expense,675,eSewa
+TXN0054,2025-02-14,2,February,Milk and eggs,Groceries,Expense,570,Unknown
+TXN0055,2025-02-14,2,February,Micro bus fare,Transport,Expense,78,Cash
+TXN0056,2025-02-14,2,February,Pathao ride,Transport,Expense,385,Cash
+TXN0057,2025-02-16,2,February,Micro bus fare,Transport,Expense,55,Cash
+TXN0058,2025-02-18,2,February,Weekend outing,Entertainment,Expense,1295,eSewa
+TXN0059,2025-02-19,2,February,Micro bus fare,Transport,Expense,69,Khalti
+TXN0060,2025-02-19,2,February,Momo at local restaurant,Dining Out,Expense,280,eSewa
+TXN0061,2025-02-21,2,February,Neighbourhood grocery store,Groceries,Expense,895,Cash
+TXN0062,2025-02-23,2,February,Big Mart groceries,Groceries,Expense,1695,Cash
+TXN0063,2025-02-24,2,February,Shoes,Shopping,Expense,5735,Credit Card
+TXN0064,2025-02-27,2,February,Lab tests,Health,Expense,1580,Cash
+TXN0065,2025-02-28,2,February,Monthly salary,Salary,Income,85000,Bank Transfer
+TXN0066,2025-03-01,3,March,Neighbourhood grocery store,Groceries,Expense,690,Cash
+TXN0067,2025-03-01,3,March,Mobile data and recharge,Mobile & Data,Expense,830,eSewa
+TXN0068,2025-03-03,3,March,Milk and eggs,Groceries,Expense,295,Cash
+TXN0069,2025-03-05,3,March,Office lunch order,Dining Out,Expense,345,Khalti
+TXN0070,2025-03-05,3,March,Room rent,Rent,Expense,22000,Mobile Banking
+TXN0071,2025-03-05,3,March,Micro bus fare,Uncategorized,Expense,77,Cash
+TXN0072,2025-03-06,3,March,Big Mart groceries,Groceries,Expense,935,Cash
+TXN0073,2025-03-07,3,March,Sent money to family,Family Support,Expense,8000,eSewa
+TXN0074,2025-03-08,3,March,Petrol for scooter,Transport,Expense,1380,Cash
+TXN0075,2025-03-09,3,March,Internet bill,Utilities,Expense,1500,Mobile Banking
+TXN0076,2025-03-09,3,March,Big Mart groceries,Groceries,Expense,1410,Khalti
+TXN0077,2025-03-09,3,March,Micro bus fare,Transport,Expense,60,Cash
+TXN0078,2025-03-09,3,March,Futsal with friends,Entertainment,Expense,500,Credit Card
+TXN0079,2025-03-12,3,March,Milk and eggs,Groceries,Expense,315,Mobile Banking
+TXN0080,2025-03-13,3,March,Pathao ride,Transport,Expense,370,eSewa
+TXN0081,2025-03-14,3,March,Online order (Daraz),Shopping,Expense,3900,Mobile Banking
+TXN0082,2025-03-15,3,March,Water bill,Utilities,Expense,395,Cash
+TXN0083,2025-03-15,3,March,Electricity bill (NEA),Utilities,Expense,1575,Mobile Banking
+TXN0084,2025-03-16,3,March,Vegetable market (Kalimati),Groceries,Expense,1765,Cash
+TXN0085,2025-03-20,3,March,Petrol for scooter,Transport,Expense,1095,Khalti
+TXN0086,2025-03-22,3,March,Office lunch order,Dining Out,Expense,505,Cash
+TXN0088,2025-03-25,3,March,Micro bus fare,Transport,Expense,62,Cash
+TXN0089,2025-03-25,3,March,Office lunch order,Dining Out,Expense,550,Debit Card
+TXN0090,2025-03-28,3,March,Monthly salary,Salary,Income,85000,Bank Transfer
+TXN0091,2025-03-29,3,March,Micro bus fare,Transport,Expense,39,Khalti
+TXN0092,2025-03-30,3,March,Scooter service,Transport,Expense,1270,Cash
+TXN0093,2025-03-31,3,March,Savings account interest,Interest,Income,2150,Bank Transfer
+TXN0094,2025-03-31,3,March,Vegetable market (Kalimati),Groceries,Expense,1415,eSewa
+TXN0095,2025-04-01,4,April,Dinner with friends,Dining Out,Expense,1300,eSewa
+TXN0096,2025-04-02,4,April,Neighbourhood grocery store,Groceries,Expense,590,Cash
+TXN0097,2025-04-02,4,April,Micro bus fare,Transport,Expense,62,eSewa
+TXN0098,2025-04-03,4,April,Petrol for scooter,Transport,Expense,1470,Khalti
+TXN0099,2025-04-03,4,April,Thakali khana set,Dining Out,Expense,495,Cash
+TXN0100,2025-04-05,4,April,Sent money to family,Family Support,Expense,8000,eSewa
+TXN0101,2025-04-05,4,April,Room rent,Rent,Expense,22000,Bank Transfer
+TXN0102,2025-04-07,4,April,InDrive ride,Transport,Expense,245,eSewa
+TXN0103,2025-04-08,4,April,Movie ticket (QFX),Entertainment,Expense,695,eSewa
+TXN0104,2025-04-08,4,April,Micro bus fare,Transport,Expense,46,Khalti
+TXN0105,2025-04-08,4,April,Micro bus fare,Transport,Expense,42,Cash
+TXN0106,2025-04-08,4,April,Momo at local restaurant,Dining Out,Expense,565,Credit Card
+TXN0107,2025-04-08,4,April,Milk and eggs,Groceries,Expense,335,Debit Card
+TXN0108,2025-04-09,4,April,Internet bill,Utilities,Expense,1500,eSewa
+TXN0109,2025-04-09,4,April,InDrive ride,Transport,Expense,370,Cash
+TXN0110,2025-04-10,4,April,Mobile data and recharge,Mobile & Data,Expense,640,eSewa
+TXN0111,2025-04-10,4,April,Electricity bill (NEA),Utilities,Expense,1640,eSewa
+TXN0112,2025-04-10,4,April,Milk and eggs,Groceries,Expense,425,Mobile Banking
+TXN0113,2025-04-11,4,April,Life insurance premium,Insurance,Expense,6500,Bank Transfer
+TXN0114,2025-04-13,4,April,Micro bus fare,Transport,Expense,38,Cash
+TXN0115,2025-04-15,4,April,Water bill,Utilities,Expense,375,Cash
+TXN0116,2025-04-16,4,April,Lab tests,Health,Expense,3040,Debit Card
+TXN0117,2025-04-18,4,April,Movie ticket (QFX),Entertainment,Expense,635,Khalti
+TXN0118,2025-04-18,4,April,Big Mart groceries,Groceries,Expense,2670,eSewa
+TXN0119,2025-04-18,4,April,Petrol for scooter,Transport,Expense,1310,Khalti
+TXN0120,2025-04-18,4,April,Pokhara trip - bus tickets,Travel,Expense,3200,Cash
+TXN0121,2025-04-19,4,April,Futsal with friends,Entertainment,Expense,470,Khalti
+TXN0122,2025-04-19,4,April,Office lunch order,Dining Out,Expense,575,Credit Card
+TXN0123,2025-04-19,4,April,Pokhara trip - hotel (2 nights),Travel,Expense,11500,Credit Card
+TXN0124,2025-04-20,4,April,Pokhara trip - food and activities,Travel,Expense,9800,eSewa
+TXN0125,2025-04-21,4,April,Office lunch order,Dining Out,Expense,625,Credit Card
+TXN0126,2025-04-22,4,April,Freelance project payment,Freelance,Income,9790,eSewa
+TXN0127,2025-04-23,4,April,InDrive ride,Transport,Expense,385,Cash
+TXN0128,2025-04-23,4,April,Pathao ride,Transport,Expense,315,Cash
+TXN0129,2025-04-25,4,April,Cafe coffee and snacks,Dining Out,Expense,380,eSewa
+TXN0130,2025-04-26,4,April,No description,Groceries,Expense,450,Cash
+TXN0131,2025-04-26,4,April,Dinner with friends,Dining Out,Expense,2915,eSewa
+TXN0132,2025-04-26,4,April,Micro bus fare,Transport,Expense,78,eSewa
+TXN0133,2025-04-26,4,April,Doctor consultation,Health,Expense,2385,Cash
+TXN0134,2025-04-28,4,April,Monthly salary,Salary,Income,85000,Bank Transfer
+TXN0135,2025-04-30,4,April,Phone accessories,Shopping,Expense,2085,Mobile Banking
+TXN0136,2025-05-02,5,May,Micro bus fare,Transport,Expense,76,Unknown
+TXN0137,2025-05-03,5,May,Petrol for scooter,Transport,Expense,970,Cash
+TXN0138,2025-05-04,5,May,Room rent,Rent,Expense,22000,Mobile Banking
+TXN0139,2025-05-05,5,May,Futsal with friends,Entertainment,Expense,695,eSewa
+TXN0140,2025-05-05,5,May,Sent money to family,Family Support,Expense,8000,eSewa
+TXN0141,2025-05-05,5,May,Milk and eggs,Groceries,Expense,420,Mobile Banking
+TXN0142,2025-05-07,5,May,Freelance project payment,Freelance,Income,9490,Bank Transfer
+TXN0143,2025-05-07,5,May,Micro bus fare,Transport,Expense,71,Unknown
+TXN0144,2025-05-08,5,May,Mobile data and recharge,Mobile & Data,Expense,655,Unknown
+TXN0145,2025-05-09,5,May,Movie ticket (QFX),Entertainment,Expense,755,Cash
+TXN0146,2025-05-11,5,May,Electricity bill (NEA),Utilities,Expense,1505,eSewa
+TXN0147,2025-05-13,5,May,Internet bill,Utilities,Expense,1500,Mobile Banking
+TXN0148,2025-05-15,5,May,Office lunch order,Dining Out,Expense,455,eSewa
+TXN0149,2025-05-15,5,May,Momo at local restaurant,Dining Out,Expense,540,Cash
+TXN0150,2025-05-15,5,May,Water bill,Utilities,Expense,390,Cash
+TXN0151,2025-05-19,5,May,Spotify subscription,Entertainment,Expense,250,eSewa
+TXN0152,2025-05-19,5,May,Dinner with friends,Dining Out,Expense,2570,Cash
+TXN0153,2025-05-20,5,May,Micro bus fare,Transport,Expense,63,Khalti
+TXN0154,2025-05-22,5,May,Petrol for scooter,Transport,Expense,940,Cash
+TXN0155,2025-05-23,5,May,Milk and eggs,Groceries,Expense,405,Debit Card
+TXN0156,2025-05-24,5,May,Micro bus fare,Transport,Expense,57,eSewa
+TXN0157,2025-05-25,5,May,InDrive ride,Transport,Expense,220,Khalti
+TXN0158,2025-05-26,5,May,Cafe coffee and snacks,Dining Out,Expense,365,Khalti
+TXN0159,2025-05-27,5,May,InDrive ride,Uncategorized,Expense,470,Khalti
+TXN0160,2025-05-27,5,May,Vegetable market (Kalimati),Groceries,Expense,1460,Cash
+TXN0161,2025-05-28,5,May,Milk and eggs,Groceries,Expense,550,Cash
+TXN0162,2025-05-28,5,May,Monthly salary,Salary,Income,85000,Bank Transfer
+TXN0163,2025-05-29,5,May,Dinner with friends,Dining Out,Expense,2765,Cash
+TXN0164,2025-05-30,5,May,Vegetable market (Kalimati),Groceries,Expense,1265,Khalti
+TXN0165,2025-05-31,5,May,Petrol for scooter,Transport,Expense,1225,Cash
+TXN0166,2025-05-31,5,May,Thakali khana set,Dining Out,Expense,845,Cash
+TXN0167,2025-06-01,6,June,InDrive ride,Transport,Expense,330,Cash
+TXN0168,2025-06-03,6,June,Dinner with friends,Dining Out,Expense,1650,eSewa
+TXN0169,2025-06-04,6,June,Micro bus fare,Transport,Expense,64,Cash
+TXN0170,2025-06-04,6,June,Room rent,Rent,Expense,22000,Mobile Banking
+TXN0171,2025-06-05,6,June,Micro bus fare,Transport,Expense,69,Cash
+TXN0172,2025-06-05,6,June,InDrive ride,Transport,Expense,545,eSewa
+TXN0173,2025-06-05,6,June,Bhatbhateni Supermarket,Groceries,Expense,2880,eSewa
+TXN0174,2025-06-08,6,June,Cafe coffee and snacks,Dining Out,Expense,490,eSewa
+TXN0175,2025-06-08,6,June,Sent money to family,Family Support,Expense,8000,eSewa
+TXN0176,2025-06-09,6,June,Milk and eggs,Groceries,Expense,355,eSewa
+TXN0177,2025-06-09,6,June,Thakali khana set,Dining Out,Expense,465,eSewa
+TXN0178,2025-06-10,6,June,Mobile data and recharge,Mobile & Data,Expense,890,Khalti
+TXN0179,2025-06-11,6,June,Micro bus fare,Transport,Expense,65,Cash
+TXN0180,2025-06-11,6,June,Electricity bill (NEA),Utilities,Expense,1055,eSewa
+TXN0181,2025-06-11,6,June,Water bill,Utilities,Expense,420,Cash
+TXN0182,2025-06-12,6,June,Weekend outing,Entertainment,Expense,935,Credit Card
+TXN0183,2025-06-13,6,June,Internet bill,Utilities,Expense,1500,eSewa
+TXN0184,2025-06-13,6,June,Bhatbhateni Supermarket,Groceries,Expense,1920,Debit Card
+TXN0185,2025-06-14,6,June,Movie ticket (QFX),Entertainment,Expense,635,eSewa
+TXN0186,2025-06-14,6,June,Scooter service,Transport,Expense,2195,Cash
+TXN0187,2025-06-15,6,June,Milk and eggs,Groceries,Expense,290,Cash
+TXN0188,2025-06-15,6,June,Micro bus fare,Transport,Expense,30,Cash
+TXN0189,2025-06-16,6,June,Cafe coffee and snacks,Dining Out,Expense,560,eSewa
+TXN0190,2025-06-16,6,June,Pathao ride,Transport,Expense,525,Cash
+TXN0191,2025-06-17,6,June,Dinner with friends,Dining Out,Expense,2605,Debit Card
+TXN0192,2025-06-19,6,June,Neighbourhood grocery store,Groceries,Expense,1100,eSewa
+TXN0193,2025-06-21,6,June,Big Mart groceries,Groceries,Expense,2590,Mobile Banking
+TXN0194,2025-06-23,6,June,InDrive ride,Transport,Expense,375,Khalti
+TXN0195,2025-06-25,6,June,Cafe coffee and snacks,Dining Out,Expense,610,Khalti
+TXN0196,2025-06-26,6,June,Pathao ride,Transport,Expense,300,Cash
+TXN0197,2025-06-27,6,June,Petrol for scooter,Transport,Expense,850,Cash
+TXN0198,2025-06-28,6,June,No description,Transport,Expense,485,Khalti
+TXN0199,2025-06-28,6,June,Monthly salary,Salary,Income,85000,Bank Transfer
+TXN0200,2025-06-29,6,June,Vegetable market (Kalimati),Groceries,Expense,960,Debit Card
+TXN0201,2025-06-30,6,June,Savings account interest,Interest,Income,1835,Bank Transfer
+TXN0202,2025-06-30,6,June,Weekend outing,Entertainment,Expense,1040,Khalti
+TXN0203,2025-07-01,7,July,Room rent,Rent,Expense,22000,Mobile Banking
+TXN0204,2025-07-01,7,July,Micro bus fare,Transport,Expense,64,Khalti
+TXN0205,2025-07-02,7,July,Neighbourhood grocery store,Groceries,Expense,805,eSewa
+TXN0206,2025-07-04,7,July,Big Mart groceries,Groceries,Expense,1935,Mobile Banking
+TXN0207,2025-07-05,7,July,Office lunch order,Dining Out,Expense,410,Cash
+TXN0208,2025-07-06,7,July,Dinner with friends,Dining Out,Expense,1755,Debit Card
+TXN0209,2025-07-06,7,July,Mobile data and recharge,Mobile & Data,Expense,540,eSewa
+TXN0210,2025-07-08,7,July,Sent money to family,Family Support,Expense,8000,Bank Transfer
+TXN0211,2025-07-08,7,July,Internet bill,Utilities,Expense,1500,eSewa
+TXN0212,2025-07-10,7,July,Pathao ride,Transport,Expense,205,Khalti
+TXN0213,2025-07-11,7,July,Milk and eggs,Groceries,Expense,545,eSewa
+TXN0214,2025-07-11,7,July,Vegetable market (Kalimati),Groceries,Expense,1200,eSewa
+TXN0215,2025-07-13,7,July,Doctor consultation,Health,Expense,1265,eSewa
+TXN0216,2025-07-13,7,July,Spotify subscription,Entertainment,Expense,250,eSewa
+TXN0217,2025-07-13,7,July,Micro bus fare,Transport,Expense,52,Khalti
+TXN0218,2025-07-15,7,July,Electricity bill (NEA),Utilities,Expense,1110,eSewa
+TXN0219,2025-07-15,7,July,Scooter service,Transport,Expense,1915,Cash
+TXN0220,2025-07-15,7,July,Water bill,Utilities,Expense,425,Cash
+TXN0221,2025-07-16,7,July,Life insurance premium,Insurance,Expense,6500,Bank Transfer
+TXN0222,2025-07-17,7,July,Petrol for scooter,Transport,Expense,1190,Khalti
+TXN0223,2025-07-17,7,July,Futsal with friends,Entertainment,Expense,670,Khalti
+TXN0225,2025-07-19,7,July,Movie ticket (QFX),Entertainment,Expense,850,eSewa
+TXN0226,2025-07-20,7,July,Clothes shopping,Shopping,Expense,6690,Credit Card
+TXN0227,2025-07-20,7,July,Neighbourhood grocery store,Groceries,Expense,595,eSewa
+TXN0228,2025-07-21,7,July,No description,Groceries,Expense,2645,Khalti
+TXN0229,2025-07-24,7,July,Big Mart groceries,Groceries,Expense,3115,eSewa
+TXN0230,2025-07-25,7,July,InDrive ride,Transport,Expense,215,Cash
+TXN0231,2025-07-25,7,July,Cafe coffee and snacks,Dining Out,Expense,890,eSewa
+TXN0232,2025-07-25,7,July,Shoes,Shopping,Expense,2695,Credit Card
+TXN0233,2025-07-26,7,July,Micro bus fare,Transport,Expense,74,eSewa
+TXN0234,2025-07-27,7,July,Lab tests,Health,Expense,1890,Debit Card
+TXN0235,2025-07-28,7,July,Monthly salary,Salary,Income,92000,Bank Transfer
+TXN0236,2025-07-28,7,July,Micro bus fare,Transport,Expense,32,Cash
+TXN0237,2025-07-29,7,July,Micro bus fare,Transport,Expense,63,Khalti
+TXN0238,2025-07-29,7,July,Big Mart groceries,Groceries,Expense,2425,Mobile Banking
+TXN0239,2025-07-29,7,July,Petrol for scooter,Transport,Expense,875,Khalti
+TXN0240,2025-07-31,7,July,Scooter service,Transport,Expense,1435,Khalti
+TXN0242,2025-08-01,8,August,Big Mart groceries,Groceries,Expense,2080,Debit Card
+TXN0243,2025-08-01,8,August,Room rent,Rent,Expense,22000,Mobile Banking
+TXN0244,2025-08-01,8,August,Dinner with friends,Dining Out,Expense,2505,Cash
+TXN0246,2025-08-02,8,August,Petrol for scooter,Transport,Expense,1120,eSewa
+TXN0247,2025-08-02,8,August,Momo at local restaurant,Dining Out,Expense,350,Credit Card
+TXN0248,2025-08-04,8,August,Petrol for scooter,Transport,Expense,1290,Cash
+TXN0249,2025-08-06,8,August,Thakali khana set,Dining Out,Expense,595,Khalti
+TXN0250,2025-08-06,8,August,Petrol for scooter,Transport,Expense,1255,Khalti
+TXN0251,2025-08-07,8,August,Sent money to family,Family Support,Expense,8000,eSewa
+TXN0252,2025-08-08,8,August,Scooter service,Transport,Expense,1775,Khalti
+TXN0253,2025-08-08,8,August,Pathao ride,Transport,Expense,325,Cash
+TXN0254,2025-08-09,8,August,Excel and SQL workshop fee,Education,Expense,15000,Unknown
+TXN0255,2025-08-10,8,August,Scooter service,Transport,Expense,1035,Cash
+TXN0256,2025-08-10,8,August,Netflix subscription,Entertainment,Expense,650,Unknown
+TXN0257,2025-08-11,8,August,Electricity bill (NEA),Utilities,Expense,1800,eSewa
+TXN0258,2025-08-11,8,August,Spotify subscription,Entertainment,Expense,250,Cash
+TXN0259,2025-08-11,8,August,Milk and eggs,Groceries,Expense,395,Mobile Banking
+TXN0260,2025-08-12,8,August,Water bill,Utilities,Expense,435,Cash
+TXN0261,2025-08-12,8,August,Bhatbhateni Supermarket,Groceries,Expense,1420,Cash
+TXN0262,2025-08-13,8,August,Petrol for scooter,Transport,Expense,1405,Cash
+TXN0263,2025-08-14,8,August,No description,Utilities,Expense,1500,eSewa
+TXN0264,2025-08-14,8,August,Micro bus fare,Transport,Expense,77,Cash
+TXN0265,2025-08-15,8,August,Weekend outing,Entertainment,Expense,1960,eSewa
+TXN0266,2025-08-15,8,August,Micro bus fare,Transport,Expense,71,eSewa
+TXN0267,2025-08-15,8,August,Phone accessories,Shopping,Expense,2085,Credit Card
+TXN0268,2025-08-16,8,August,Micro bus fare,Transport,Expense,44,Cash
+TXN0269,2025-08-20,8,August,Dinner with friends,Dining Out,Expense,2770,eSewa
+TXN0270,2025-08-23,8,August,Freelance project payment,Freelance,Income,9440,eSewa
+TXN0271,2025-08-24,8,August,Milk and eggs,Groceries,Expense,440,eSewa
+TXN0272,2025-08-26,8,August,Teej gifts,Festival & Gifts,Expense,3500,Cash
+TXN0273,2025-08-27,8,August,Pharmacy medicines,Health,Expense,965,Cash
+TXN0274,2025-08-27,8,August,Pathao ride,Transport,Expense,175,Cash
+TXN0275,2025-08-28,8,August,Monthly salary,Salary,Income,92000,Bank Transfer
+TXN0276,2025-08-28,8,August,Vegetable market (Kalimati),Groceries,Expense,880,eSewa
+TXN0277,2025-08-29,8,August,Big Mart groceries,Groceries,Expense,2190,Cash
+TXN0278,2025-08-29,8,August,Milk and eggs,Groceries,Expense,435,Debit Card
+TXN0279,2025-09-01,9,September,Big Mart groceries,Groceries,Expense,3120,Debit Card
+TXN0280,2025-09-02,9,September,Mobile data and recharge,Mobile & Data,Expense,620,Khalti
+TXN0281,2025-09-03,9,September,Petrol for scooter,Transport,Expense,1430,eSewa
+TXN0282,2025-09-04,9,September,Cafe coffee and snacks,Dining Out,Expense,605,Cash
+TXN0283,2025-09-04,9,September,Micro bus fare,Transport,Expense,43,Unknown
+TXN0284,2025-09-04,9,September,No description,Rent,Expense,22000,Bank Transfer
+TXN0285,2025-09-04,9,September,Sent money to family,Family Support,Expense,8000,Bank Transfer
+TXN0286,2025-09-05,9,September,Big Mart groceries,Groceries,Expense,2910,Mobile Banking
+TXN0287,2025-09-05,9,September,Cafe coffee and snacks,Dining Out,Expense,835,Cash
+TXN0288,2025-09-05,9,September,Micro bus fare,Transport,Expense,53,Khalti
+TXN0289,2025-09-06,9,September,Micro bus fare,Transport,Expense,74,Cash
+TXN0290,2025-09-08,9,September,Electricity bill (NEA),Utilities,Expense,910,eSewa
+TXN0291,2025-09-08,9,September,Vegetable market (Kalimati),Groceries,Expense,1705,eSewa
+TXN0292,2025-09-09,9,September,InDrive ride,Transport,Expense,205,eSewa
+TXN0293,2025-09-09,9,September,Water bill,Utilities,Expense,445,Cash
+TXN0294,2025-09-10,9,September,Momo at local restaurant,Dining Out,Expense,500,eSewa
+TXN0295,2025-09-10,9,September,Neighbourhood grocery store,Groceries,Expense,485,Cash
+TXN0296,2025-09-11,9,September,Petrol for scooter,Transport,Expense,1355,Cash
+TXN0297,2025-09-13,9,September,Online order (Daraz),Shopping,Expense,2645,eSewa
+TXN0299,2025-09-15,9,September,Internet bill,Utilities,Expense,1500,eSewa
+TXN0300,2025-09-16,9,September,Micro bus fare,Transport,Expense,42,eSewa
+TXN0301,2025-09-16,9,September,Petrol for scooter,Transport,Expense,1425,Cash
+TXN0302,2025-09-16,9,September,Lab tests,Health,Expense,3035,Unknown
+TXN0303,2025-09-17,9,September,Office lunch order,Dining Out,Expense,305,eSewa
+TXN0304,2025-09-18,9,September,Scooter service,Transport,Expense,1445,eSewa
+TXN0305,2025-09-18,9,September,Weekend outing,Entertainment,Expense,980,Cash
+TXN0306,2025-09-19,9,September,Milk and eggs,Groceries,Expense,595,eSewa
+TXN0307,2025-09-19,9,September,Bhatbhateni Supermarket,Groceries,Expense,1915,eSewa
+TXN0308,2025-09-21,9,September,Dinner with friends,Dining Out,Expense,1485,Cash
+TXN0309,2025-09-22,9,September,Thakali khana set,Dining Out,Expense,460,Debit Card
+TXN0310,2025-09-22,9,September,Spotify subscription,Entertainment,Expense,250,Credit Card
+TXN0311,2025-09-23,9,September,Micro bus fare,Transport,Expense,50,Khalti
+TXN0312,2025-09-24,9,September,Dashain bonus,Bonus,Income,92000,Bank Transfer
+TXN0313,2025-09-25,9,September,Neighbourhood grocery store,Groceries,Expense,750,Khalti
+TXN0314,2025-09-26,9,September,Pathao ride,Transport,Expense,360,Khalti
+TXN0315,2025-09-26,9,September,Pathao ride,Transport,Expense,545,eSewa
+TXN0316,2025-09-27,9,September,Dashain shopping for family,Festival & Gifts,Expense,14500,Credit Card
+TXN0317,2025-09-28,9,September,Monthly salary,Salary,Income,92000,Bank Transfer
+TXN0318,2025-09-28,9,September,Pathao ride,Transport,Expense,240,Khalti
+TXN0319,2025-09-29,9,September,Bus ticket to home for Dashain,Travel,Expense,2400,Cash
+TXN0320,2025-09-30,9,September,Savings account interest,Interest,Income,1840,Bank Transfer
+TXN0321,2025-10-01,10,October,Dashain tika gifts,Festival & Gifts,Expense,6000,Cash
+TXN0322,2025-10-01,10,October,Room rent,Rent,Expense,22000,Bank Transfer
+TXN0323,2025-10-02,10,October,Pathao ride,Transport,Expense,225,Khalti
+TXN0324,2025-10-02,10,October,Bhatbhateni Supermarket,Groceries,Expense,2790,Mobile Banking
+TXN0325,2025-10-03,10,October,Return bus ticket,Travel,Expense,2400,Cash
+TXN0326,2025-10-04,10,October,Bhatbhateni Supermarket,Groceries,Expense,3685,Mobile Banking
+TXN0327,2025-10-04,10,October,Pathao ride,Transport,Expense,330,Khalti
+TXN0328,2025-10-04,10,October,Cafe coffee and snacks,Dining Out,Expense,840,Khalti
+TXN0329,2025-10-05,10,October,Neighbourhood grocery store,Groceries,Expense,580,Debit Card
+TXN0330,2025-10-05,10,October,Weekend outing,Entertainment,Expense,2420,Khalti
+TXN0331,2025-10-05,10,October,Pathao ride,Transport,Expense,470,Khalti
+TXN0332,2025-10-06,10,October,Sent money to family,Family Support,Expense,8000,eSewa
+TXN0333,2025-10-06,10,October,Movie ticket (QFX),Entertainment,Expense,465,Khalti
+TXN0334,2025-10-07,10,October,Momo at local restaurant,Dining Out,Expense,355,Cash
+TXN0335,2025-10-07,10,October,Mobile data and recharge,Mobile & Data,Expense,705,Khalti
+TXN0336,2025-10-07,10,October,Bhatbhateni Supermarket,Groceries,Expense,2445,eSewa
+TXN0337,2025-10-09,10,October,Vegetable market (Kalimati),Groceries,Expense,845,Cash
+TXN0338,2025-10-09,10,October,Pathao ride,Transport,Expense,335,Cash
+TXN0339,2025-10-10,10,October,Water bill,Utilities,Expense,435,Cash
+TXN0340,2025-10-10,10,October,Thakali khana set,Dining Out,Expense,585,Khalti
+TXN0341,2025-10-10,10,October,Life insurance premium,Insurance,Expense,6500,Bank Transfer
+TXN0342,2025-10-11,10,October,Bhatbhateni Supermarket,Groceries,Expense,4350,Cash
+TXN0343,2025-10-11,10,October,Micro bus fare,Transport,Expense,77,Cash
+TXN0344,2025-10-12,10,October,InDrive ride,Transport,Expense,235,Khalti
+TXN0345,2025-10-13,10,October,Internet bill,Utilities,Expense,1500,eSewa
+TXN0346,2025-10-13,10,October,InDrive ride,Transport,Expense,415,Cash
+TXN0347,2025-10-14,10,October,Electricity bill (NEA),Utilities,Expense,1700,eSewa
+TXN0348,2025-10-17,10,October,Phone accessories,Shopping,Expense,1620,Debit Card
+TXN0349,2025-10-17,10,October,Pathao ride,Transport,Expense,220,Khalti
+TXN0350,2025-10-17,10,October,Big Mart groceries,Groceries,Expense,2120,eSewa
+TXN0351,2025-10-19,10,October,Office lunch order,Dining Out,Expense,635,Cash
+TXN0352,2025-10-21,10,October,Vegetable market (Kalimati),Groceries,Expense,1195,Cash
+TXN0353,2025-10-21,10,October,Tihar decorations and sweets,Festival & Gifts,Expense,4200,eSewa
+TXN0354,2025-10-22,10,October,Bhai Tika gifts,Festival & Gifts,Expense,5500,Cash
+TXN0355,2025-10-23,10,October,Micro bus fare,Transport,Expense,56,Cash
+TXN0356,2025-10-24,10,October,Pathao ride,Transport,Expense,575,Cash
+TXN0357,2025-10-27,10,October,Pathao ride,Transport,Expense,390,Cash
+TXN0358,2025-10-28,10,October,Monthly salary,Salary,Income,92000,Bank Transfer
+TXN0359,2025-11-01,11,November,Micro bus fare,Transport,Expense,45,Cash
+TXN0360,2025-11-02,11,November,Room rent,Rent,Expense,22000,Bank Transfer
+TXN0361,2025-11-03,11,November,Sent money to family,Family Support,Expense,8000,Bank Transfer
+TXN0362,2025-11-03,11,November,Dinner with friends,Dining Out,Expense,2400,Khalti
+TXN0363,2025-11-04,11,November,Petrol for scooter,Transport,Expense,1000,eSewa
+TXN0364,2025-11-05,11,November,Books and stationery,Education,Expense,2800,Cash
+TXN0365,2025-11-05,11,November,Micro bus fare,Transport,Expense,67,eSewa
+TXN0366,2025-11-05,11,November,Mobile data and recharge,Mobile & Data,Expense,595,Khalti
+TXN0367,2025-11-06,11,November,Micro bus fare,Transport,Expense,73,Cash
+TXN0368,2025-11-09,11,November,Electricity bill (NEA),Utilities,Expense,1190,Mobile Banking
+TXN0369,2025-11-10,11,November,Micro bus fare,Transport,Expense,33,Unknown
+TXN0370,2025-11-11,11,November,Neighbourhood grocery store,Uncategorized,Expense,455,eSewa
+TXN0371,2025-11-14,11,November,Friend's wedding gift,Festival & Gifts,Expense,5000,Cash
+TXN0372,2025-11-14,11,November,Petrol for scooter,Transport,Expense,1265,eSewa
+TXN0373,2025-11-14,11,November,Big Mart groceries,Groceries,Expense,2560,Cash
+TXN0374,2025-11-14,11,November,Pathao ride,Transport,Expense,335,Cash
+TXN0375,2025-11-14,11,November,Vegetable market (Kalimati),Groceries,Expense,755,Cash
+TXN0376,2025-11-15,11,November,Vegetable market (Kalimati),Groceries,Expense,785,Mobile Banking
+TXN0377,2025-11-15,11,November,Water bill,Utilities,Expense,430,Cash
+TXN0378,2025-11-15,11,November,Internet bill,Utilities,Expense,1500,eSewa
+TXN0379,2025-11-17,11,November,Dinner with friends,Dining Out,Expense,1885,Debit Card
+TXN0380,2025-11-17,11,November,Scooter service,Transport,Expense,1695,Cash
+TXN0381,2025-11-17,11,November,Shoes,Shopping,Expense,5240,Debit Card
+TXN0382,2025-11-18,11,November,Momo at local restaurant,Dining Out,Expense,545,eSewa
+TXN0383,2025-11-19,11,November,Neighbourhood grocery store,Groceries,Expense,830,Mobile Banking
+TXN0384,2025-11-22,11,November,InDrive ride,Transport,Expense,345,eSewa
+TXN0385,2025-11-22,11,November,Thakali khana set,Dining Out,Expense,775,Debit Card
+TXN0386,2025-11-23,11,November,InDrive ride,Transport,Expense,330,Cash
+TXN0387,2025-11-23,11,November,Momo at local restaurant,Dining Out,Expense,560,Khalti
+TXN0388,2025-11-23,11,November,Cafe coffee and snacks,Dining Out,Expense,620,eSewa
+TXN0389,2025-11-24,11,November,Bhatbhateni Supermarket,Groceries,Expense,3255,Khalti
+TXN0390,2025-11-24,11,November,Neighbourhood grocery store,Groceries,Expense,635,Mobile Banking
+TXN0391,2025-11-25,11,November,Freelance project payment,Freelance,Income,12305,eSewa
+TXN0392,2025-11-26,11,November,Doctor consultation,Health,Expense,2390,Cash
+TXN0393,2025-11-27,11,November,Spotify subscription,Entertainment,Expense,250,Khalti
+TXN0394,2025-11-28,11,November,Monthly salary,Salary,Income,92000,Bank Transfer
+TXN0395,2025-11-29,11,November,InDrive ride,Transport,Expense,270,Khalti
+TXN0396,2025-11-29,11,November,No description,Transport,Expense,500,Cash
+TXN0397,2025-11-30,11,November,Big Mart groceries,Groceries,Expense,1630,Cash
+TXN0398,2025-12-01,12,December,Vegetable market (Kalimati),Groceries,Expense,1005,Khalti
+TXN0399,2025-12-03,12,December,Micro bus fare,Transport,Expense,35,Khalti
+TXN0400,2025-12-03,12,December,Micro bus fare,Transport,Expense,44,Cash
+TXN0401,2025-12-04,12,December,Neighbourhood grocery store,Groceries,Expense,830,Mobile Banking
+TXN0402,2025-12-05,12,December,Clothes shopping,Shopping,Expense,6705,eSewa
+TXN0403,2025-12-05,12,December,Room rent,Rent,Expense,22000,Bank Transfer
+TXN0404,2025-12-06,12,December,Vegetable market (Kalimati),Groceries,Expense,785,eSewa
+TXN0405,2025-12-07,12,December,Micro bus fare,Transport,Expense,68,Cash
+TXN0406,2025-12-07,12,December,Cafe coffee and snacks,Dining Out,Expense,830,Cash
+TXN0407,2025-12-07,12,December,Doctor consultation,Health,Expense,1155,eSewa
+TXN0408,2025-12-08,12,December,Momo at local restaurant,Dining Out,Expense,445,Debit Card
+TXN0409,2025-12-08,12,December,Sent money to family,Family Support,Expense,8000,Bank Transfer
+TXN0410,2025-12-08,12,December,Pathao ride,Transport,Expense,295,Khalti
+TXN0411,2025-12-09,12,December,Cafe coffee and snacks,Dining Out,Expense,860,Cash
+TXN0412,2025-12-10,12,December,Scooter service,Transport,Expense,1315,Cash
+TXN0413,2025-12-10,12,December,Mobile data and recharge,Mobile & Data,Expense,990,Khalti
+TXN0414,2025-12-11,12,December,Spotify subscription,Entertainment,Expense,250,Khalti
+TXN0415,2025-12-11,12,December,Electricity bill (NEA),Utilities,Expense,1200,eSewa
+TXN0416,2025-12-13,12,December,Internet bill,Utilities,Expense,1500,Mobile Banking
+TXN0417,2025-12-15,12,December,No description,Transport,Expense,1270,Cash
+TXN0418,2025-12-15,12,December,Bhatbhateni Supermarket,Groceries,Expense,2705,Cash
+TXN0419,2025-12-15,12,December,Water bill,Utilities,Expense,475,Cash
+TXN0420,2025-12-17,12,December,Phone accessories,Shopping,Expense,2155,Credit Card
+TXN0421,2025-12-17,12,December,Netflix subscription,Entertainment,Expense,650,eSewa
+TXN0422,2025-12-18,12,December,Cafe coffee and snacks,Dining Out,Expense,800,eSewa
+TXN0423,2025-12-19,12,December,Office lunch order,Dining Out,Expense,350,Cash
+TXN0424,2025-12-19,12,December,Big Mart groceries,Groceries,Expense,1965,Cash
+TXN0425,2025-12-20,12,December,Neighbourhood grocery store,Groceries,Expense,720,eSewa
+TXN0426,2025-12-24,12,December,Year-end party and gifts,Festival & Gifts,Expense,7000,Credit Card
+TXN0427,2025-12-24,12,December,Micro bus fare,Transport,Expense,69,Cash
+TXN0428,2025-12-24,12,December,Dental check-up,Health,Expense,2430,Cash
+TXN0429,2025-12-26,12,December,Neighbourhood grocery store,Groceries,Expense,1345,Cash
+TXN0430,2025-12-26,12,December,Micro bus fare,Transport,Expense,64,Khalti
+TXN0431,2025-12-27,12,December,Petrol for scooter,Transport,Expense,1105,Cash
+TXN0432,2025-12-27,12,December,Bhatbhateni Supermarket,Groceries,Expense,1655,Khalti
+TXN0433,2025-12-28,12,December,InDrive ride,Transport,Expense,235,Cash
+TXN0434,2025-12-28,12,December,Monthly salary,Salary,Income,92000,Bank Transfer
+TXN0435,2025-12-31,12,December,Micro bus fare,Transport,Expense,30,Khalti
+TXN0436,2025-12-31,12,December,Savings account interest,Interest,Income,2235,Bank Transfer
